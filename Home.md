@@ -16,3 +16,5 @@ Without organization it is difficult to keep people’s attention. Currently, SR
 [Stage II - Project Proposal and Specifications](https://github.com/CSC-315/cab-tag-we-are-it/blob/master/docs/Stage%20II%20-%20Project%20Proposal%20and%20Specifications.pdf)
 
 [Stage III – Database Model](https://github.com/CSC-315/cab-tag-we-are-it/blob/master/docs/Stage%20III%20-%20Database%20Model.pdf)
+
+[Stage IV – Design](https://github.com/CSC-315/cab-tag-we-are-it/blob/master/docs/Stage%20IV%20-%20Design.pdf)
