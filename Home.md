@@ -18,3 +18,5 @@ Without organization it is difficult to keep people’s attention. Currently, SR
 [Stage III – Database Model](https://github.com/CSC-315/cab-tag-we-are-it/blob/master/docs/Stage%20III%20-%20Database%20Model.pdf)
 
 [Stage IV – Design](https://github.com/CSC-315/cab-tag-we-are-it/blob/master/docs/Stage%20IV%20-%20Design.pdf)
+
+[Stage Va - Construction](https://github.com/CSC-315/cab-tag-we-are-it/blob/master/docs/Stage%20Va%20-%20Construction.pdf)
