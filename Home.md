@@ -20,3 +20,5 @@ Without organization it is difficult to keep people’s attention. Currently, SR
 [Stage IV – Design](https://github.com/CSC-315/cab-tag-we-are-it/blob/master/docs/Stage%20IV%20-%20Design.pdf)
 
 [Stage Va - Construction](https://github.com/CSC-315/cab-tag-we-are-it/blob/master/docs/Stage%20Va%20-%20Construction.pdf)
+
+[Stage Vb - Construction](https://github.com/CSC-315/cab-tag-we-are-it/blob/master/docs/Stage%20Vb%20-%20Construction.pdf)
